@@ -19,3 +19,7 @@
 | OPS-01 | Production deployment | enhancement | Authentication, authorization, logging, security review, backups |
 
 Priority: source registry + taxonomy + reconciliation → permitted source adapters → validated models → product UI. No live ingestion until source terms and data quality gates pass.
+
+## Independent product track — PulseCI Trust
+
+See [PulseCI Trust roadmap](../products/pulseci-trust/ROADMAP.md) for ten additional development tasks. Keep research intelligence complimentary; build the operational security product separately. Public contributions focus on synthetic examples, policy semantics and tests; production architecture, tenant data and commercial implementation require a separate private environment.

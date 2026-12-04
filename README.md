@@ -1,6 +1,6 @@
 # PulseCI Intelligence Platform
 
-Evidence-driven cybersecurity and IT services revenue intelligence — a public, modular research-engineering starter.
+Evidence-driven cybersecurity and IT services revenue intelligence, plus an independent SME security SaaS concept — a public, modular research-engineering starter.
 
 ## Quick start
 Requires Python 3.11+; no external packages. From repository root:
@@ -16,8 +16,17 @@ Open http://127.0.0.1:8000. Read-only API: `/api/demo`; health: `/health`. Local
 - **ITSIP / ITSRIP:** Reported company revenue → evidence → normalized service/industry/geography taxonomy → modeled allocations and intersections → reconciliation → analyst review. Starter implements weighted allocation and a naive independence baseline, not real company revenue estimates.
 - **Shared core:** evidence classification, source IDs, as-of dates, confidence validation. Future: durable source register, taxonomy versioning, entity resolution, provenance and audit log.
 
+- **PulseCI Trust:** Separate commercial product concept for Indian SMEs: identity, secure access, data protection and compliance evidence workflows. See [product brief](products/pulseci-trust/README.md) and [delivery roadmap](products/pulseci-trust/ROADMAP.md). The public repository contains a synthetic demonstration only; the production SaaS, customer data and proprietary commercial implementation are separate.
+
+## Product portfolio
+| Product | Positioning | Commercial model |
+|---|---|---|
+| PulseCI Cyber | Cyber demand intelligence | Complimentary intelligence |
+| ITSIP / ITSRIP | IT services revenue intelligence | Complimentary intelligence |
+| PulseCI Trust | SME security and compliance operations | Commercial SaaS concept |
+
 ## Contribute
 See [CONTRIBUTING.md](CONTRIBUTING.md), [roadmap](docs/ROADMAP.md), [methodology](docs/METHODOLOGY.md), [data policy](docs/DATA_POLICY.md) and [security policy](SECURITY.md). Start with a small issue, add tests, and submit a PR. Public release requires owner review of intellectual-property rights and selection of a license; no blanket license is granted by this starter.
 
 ## Status
-v0.1.0 local prototype. No external connectors, real company/incident database, authentication, calibration, validated forecasts or hosted deployment. CI is configured but has not run on GitHub.
+v0.1.0 local prototype. No external connectors, real company/incident database, authentication, calibration, validated forecasts or hosted deployment. CI is configured. PulseCI Trust is an independent product concept with an offline policy simulation example; no live security controls are implemented.
