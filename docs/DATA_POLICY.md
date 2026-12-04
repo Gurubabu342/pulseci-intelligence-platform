@@ -1,0 +1,3 @@
+# Data policy
+
+Candidate public sources for future verification: CISA advisories/KEV, national CERTs, ENISA, EuRepoC, CISSM, DCID, public company filings and issuer investor relations, government statistical releases and public procurement datasets. This list is not a claim of open licensing or availability; review each source's current terms and permitted redistribution before ingesting. Store links and metadata when copying is restricted. No proprietary research-provider tables, client files, employer confidential work, personal identifiers, passwords or API keys in the repository. Demo observations are fictional. Do not publish real account-level risk scoring or commercially sensitive inferred data without appropriate review.

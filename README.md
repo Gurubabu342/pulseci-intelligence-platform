@@ -21,4 +21,3 @@ See [CONTRIBUTING.md](CONTRIBUTING.md), [roadmap](docs/ROADMAP.md), [methodology
 
 ## Status
 v0.1.0 local prototype. No external connectors, real company/incident database, authentication, calibration, validated forecasts or hosted deployment. CI is configured but has not run on GitHub.
-
