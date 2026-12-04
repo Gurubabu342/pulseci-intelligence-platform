@@ -23,3 +23,6 @@ Priority: source registry + taxonomy + reconciliation → permitted source adapt
 ## Independent product track — PulseCI Trust
 
 See [PulseCI Trust roadmap](../products/pulseci-trust/ROADMAP.md) for ten additional development tasks. Keep research intelligence complimentary; build the operational security product separately. Public contributions focus on synthetic examples, policy semantics and tests; production architecture, tenant data and commercial implementation require a separate private environment.
+
+## Geographic prioritization
+All product tracks are limited to USA, Europe and India. CORE-02 must include versioned geographic membership and explicit unallocated/out-of-scope reconciliation buckets; CYBER-01/04 and ITSIP-01/04 prioritize source coverage by these markets. The country/jurisdiction breakdown for Europe requires validation before reporting a Europe-wide aggregate. See [scope](GEOGRAPHIC_SCOPE.md).

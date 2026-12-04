@@ -1,9 +1,58 @@
 {
-  "notice": "All companies, incidents, scores and revenue figures in this file are fictional demonstration data; not market evidence.",
-  "source": {"source_id":"demo-001", "as_of":"2026-12-04", "classification":"synthetic", "confidence":0},
+  "notice": "All companies, incidents, scores and revenue figures are fictional. Revenue total is a synthetic in-scope total for USA, Europe and India, not global revenue or market evidence.",
+  "source": {
+    "source_id": "demo-001",
+    "as_of": "2026-12-04",
+    "classification": "synthetic",
+    "confidence": 0
+  },
   "cyber": [
-    {"company":"Demo Retail A", "sector":"Retail", "country":"Example market A", "exposure":0.8, "impact":0.7, "control_gap":0.6, "fit":0.8},
-    {"company":"Demo Manufacturer B", "sector":"Manufacturing", "country":"Example market B", "exposure":0.6, "impact":0.8, "control_gap":0.5, "fit":0.7}
+    {
+      "company": "Demo Retail A",
+      "sector": "Retail",
+      "country": "USA",
+      "exposure": 0.8,
+      "impact": 0.7,
+      "control_gap": 0.6,
+      "fit": 0.8
+    },
+    {
+      "company": "Demo Manufacturer B",
+      "sector": "Manufacturing",
+      "country": "India",
+      "exposure": 0.6,
+      "impact": 0.8,
+      "control_gap": 0.5,
+      "fit": 0.7
+    },
+    {
+      "company": "Demo Services C",
+      "sector": "IT services",
+      "country": "Germany",
+      "exposure": 0.7,
+      "impact": 0.6,
+      "control_gap": 0.5,
+      "fit": 0.6
+    }
   ],
-  "revenue": {"company":"Demo IT Services Co.", "period":"FY2026", "total_usd_m":1000, "vertical":{"Financial services":0.4,"Manufacturing":0.3,"Other":0.3}, "service":{"Consulting":0.3,"Managed services":0.4,"Other":0.3}, "geography":{"Europe":0.4,"North America":0.4,"Other":0.2}}
+  "revenue": {
+    "company": "Demo IT Services Co.",
+    "period": "FY2026",
+    "total_usd_m": 1000,
+    "vertical": {
+      "Financial services": 0.4,
+      "Manufacturing": 0.3,
+      "Other": 0.3
+    },
+    "service": {
+      "Consulting": 0.3,
+      "Managed services": 0.4,
+      "Other": 0.3
+    },
+    "geography": {
+      "USA": 0.4,
+      "Europe": 0.4,
+      "India": 0.2
+    }
+  }
 }

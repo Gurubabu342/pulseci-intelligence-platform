@@ -21,3 +21,8 @@ class TestEngines(unittest.TestCase):
         d=build_demo(); self.assertEqual(d['source']['confidence'],0)
         self.assertTrue(all(x['classification']=='synthetic' for x in d['revenue']['crosscut']))
         self.assertAlmostEqual(sum(x['revenue_usd_m'] for x in d['revenue']['crosscut']),1000)
+
+    def test_demo_geographic_scope(self):
+        d=build_demo()
+        self.assertEqual(set(d['revenue']['marginals']['geography']), {'USA','Europe','India'})
+        self.assertAlmostEqual(sum(d['revenue']['marginals']['geography'].values()), d['revenue']['total_usd_m'])
